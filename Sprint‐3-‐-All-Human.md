@@ -6,5 +6,9 @@
 | :---: |
 | Opdracht over kleur & contrast | 
 
+***
+
 Vandaag gaan de eerstejaars aan de slag met het checken van kleur & contrast op hun eigen websites voor de opdrachtgever.
 Mijn rol vandaag is de eerstejaars te assisteren bij het testen en documenteren van hun onderzoek.
+
+
