@@ -21,5 +21,11 @@ Drag = { ondrag, ondragend, ondragenter, ondragleave, ondragover, ondragstart, o
 
 Animation = { animationend, animationiteration, animationstart }
 
+Media = { onabot, oncanplay, oncanplaythrough, ondurationchange, onended, onerror, onloadeddata, onloadedmetadata, onloadstart, onpause, onplay, onplaying, onprogress, onratechange, onseeked, onseeking, onstalled, onsuspend, ontimeupdate, onvolumechange, onwaiting }
+
+Miscellaneous = { transitionend, onmessage, onmousewheel, ononline, onoffline, onpopstate, onshow, onstorage, ontoggle, onwheel, ontouchcancel, ontouchend, ontouchmove, ontouchstart }
+
 ```
 
+
+Ik ben aan de slag gegaan met 'naam' om wat events te creëren en daarbij heb ik ook mijn voorbeeldje laten zien.
