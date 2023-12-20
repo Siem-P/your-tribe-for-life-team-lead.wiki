@@ -17,5 +17,17 @@ Mijn deel hierin:
 
 Wat ik heb gezien:
 
+Bij Inez
+
+
+
 
 Wat ik heb gedaan:
+
+Bij Inez:
+
+Nav met active state knoppen:
+
+Bij Abeer:
+
+Voeg toe aan lijst visualisatie:
